@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - MentorMatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+    <header>
+        <nav>
+            <div class="logo"><a href="admin-dashboard.html">MentorMatch (Admin)</a></div>
+            <ul>
+                <li><a href="admin-dashboard.html">System Overview</a></li>
+                <li><a href="login.html">Logout</a></li> 
+            </ul>
+        </nav>
+    </header>
+
+    <main class="dashboard-container">
+        <h1>Admin Control Panel ⚙️</h1>
+        <p>Monitor platform metrics, manage users, and handle mentor applications.</p>
+
+        <section class="summary-cards">
+            <div class="summary-card status-mentor">
+                <h4>Total Users</h4>
+                <div class="big-number">1,245</div>
+                <p>Mentees & Mentors</p>
+            </div>
+            <div class="summary-card status-goals">
+                <h4>Active Mentors</h4>
+                <div class="big-number">35</div>
+                <p>Currently coaching</p>
+            </div>
+            <div class="summary-card status-sessions">
+                <h4>Sessions Booked (30 days)</h4>
+                <div class="big-number">210</div>
+                <p>Total platform activity</p>
+            </div>
+        </section>
+
+        <section class="dashboard-content-layout">
+            <div class="upcoming-sessions-panel">
+                <h2>🔔 Pending Mentor Applications</h2>
+                <p>Review these profiles for approval to maintain platform quality.</p>
+                
+                <div class="admin-item pending-review">
+                    <span class="admin-item-text">Applicant: David Chen (Data Science)</span>
+                    <button class="join-btn approve-btn">Review & Approve</button>
+                </div>
+                <div class="admin-item pending-review">
+                    <span class="admin-item-text">Applicant: Lena Singh (Financial Planning)</span>
+                    <button class="join-btn approve-btn">Review & Approve</button>
+                </div>
+            </div>
+
+            <div class="progress-tracking-panel">
+                <h2>📈 Platform Health & Reports</h2>
+                
+                <div class="admin-item">
+                    <span class="admin-item-text">Low Rating Alert: Aisha Sharma</span>
+                    <button class="join-btn report-btn">View Details</button>
+                </div>
+                <div class="admin-item">
+                    <span class="admin-item-text">System Uptime Report</span>
+                    <button class="join-btn report-btn">Generate CSV</button>
+                </div>
+                <div class="admin-item">
+                    <span class="admin-item-text">Payment Gateway Status</span>
+                    <button class="join-btn report-btn">Check Status</button>
+                </div>
+                
+                <a href="#" class="view-all-link">Full Reporting Panel &raquo;</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mentorship Connect. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

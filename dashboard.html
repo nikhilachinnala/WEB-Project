@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard - MentorMatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+    <header>
+        <nav>
+    <div class="logo"><a href="index.html">MentorMatch</a></div>
+    <ul>
+        <li><a href="search.html">Find a Mentor</a></li>
+        <li><a href="programs.html">Coaching Programs</a></li>  
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="login.html">Logout</a></li>
+    </ul>
+</nav>
+    </header>
+
+    <main class="dashboard-container">
+        <h1>Hello,Priya!👋</h1>
+        <p>Welcome to your personal development hub. Keep track of your sessions and goals.</p>
+
+        <section class="summary-cards">
+            <div class="summary-card status-sessions">
+                <h4>Sessions Remaining</h4>
+                <div class="big-number">3</div>
+                <p>Scheduled this month</p>
+            </div>
+            <div class="summary-card status-goals">
+                <h4>Goals Achieved</h4>
+                <div class="big-number">1 / 5</div>
+                <p>Towards career objective</p>
+            </div>
+            <div class="summary-card status-mentor">
+                <h4>Active Mentors</h4>
+                <div class="big-number">1</div>
+                <p>View mentor profile</p>
+            </div>
+        </section>
+
+        <section class="dashboard-content-layout">
+            <div class="upcoming-sessions-panel">
+                <h2>🗓️ Upcoming Sessions</h2>
+                <div class="session-item">
+                    <p class="session-title">**Session with Aisha Sharma**</p>
+                    <p class="session-details">Topic: Portfolio Review | Tuesday, Dec 10, 2:00 PM IST</p>
+                    <button class="join-btn">Join Call</button>
+                </div>
+                <div class="session-item">
+                    <p class="session-title">**Intro Session with Ben Carter**</p>
+                    <p class="session-details">Topic: Goal Setting | Friday, Dec 13, 11:00 AM IST</p>
+                    <button class="join-btn">Join Call</button>
+                </div>
+            </div>
+
+            <div class="progress-tracking-panel">
+                <h2>📈 Progress Tracking</h2>
+                <div id="goalList">
+                    <div class="goal-item completed">
+                        <span class="goal-text">Completed Skill Assessment</span>
+                        <span class="goal-status">✅</span>
+                    </div>
+                    <div class="goal-item pending">
+                        <span class="goal-text">Draft first Resume version</span>
+                        <span class="goal-status">⏳</span>
+                    </div>
+                </div>
+
+                <div class="add-goal-area">
+                    <input type="text" id="newGoalInput" placeholder="Enter a new goal here...">
+                    <button class="submit-btn" id="addGoalBtn">Add Goal</button>
+                </div>
+                
+                <a href="#" class="view-all-link">Manage All Goals &raquo;</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mentorship Connect. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

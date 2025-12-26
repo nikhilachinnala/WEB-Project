@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find a Mentor - MentorMatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="search-body">
+    <header>
+        <nav>
+    <div class="logo"><a href="index.html">MentorMatch</a></div>
+    <ul>
+        <li><a href="search.html">Find a Mentor</a></li>
+        <li><a href="programs.html">Coaching Programs</a></li>  
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="login.html">Login / Signup</a></li>
+    </ul>
+</nav>
+    </header>
+
+    <main class="search-page-content">
+        <aside class="filter-sidebar">
+            <h3>🔍 Filter Mentors</h3>
+            <div class="filter-group">
+                <label for="industry">Industry / Field</label>
+                <select id="industry">
+                    <option value="">All Industries</option>
+                    <option value="tech">Technology</option>
+                    <option value="design">Design & UX</option>
+                    <option value="finance">Finance</option>
+                    <option value="marketing">Marketing</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label>Expertise Level</label>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="beginner"> <label for="beginner">Beginner</label>
+                    <input type="checkbox" id="intermediate"> <label for="intermediate">Intermediate</label>
+                    <input type="checkbox" id="expert"> <label for="expert">Expert</label>
+                </div>
+            </div>
+            
+            <button class="submit-btn" style="margin-top: 20px;">Apply Filters</button>
+        </aside>
+
+        <section class="mentor-list">
+            <h2>Mentors Ready to Connect (6 Results)</h2>
+            <div class="mentor-card">
+                <div class="mentor-header">
+                    <div class="avatar"></div>
+                    <div>
+                        <h3>Aisha Sharma</h3>
+                        <p class="role-tag">Senior UX Designer</p>
+                    </div>
+                </div>
+                <p>Specializes in mobile app design and user research methodologies. Available for 30-min weekly sessions.</p>
+                <div class="mentor-tags">
+                    <span>#Design</span>
+                    <span>#Figma</span>
+                    <span>#Portfolio Review</span>
+                </div>
+                <a href="mentor-profile.html" class="profile-btn button">View Profile</a>
+            </div>
+            
+            <div class="mentor-card">
+                <div class="mentor-header">
+                    <div class="avatar"></div>
+                    <div>
+                        <h3>Ben Carter</h3>
+                        <p class="role-tag">Software Architect</p>
+                    </div>
+                </div>
+                <p>Experienced in scalable cloud solutions (AWS) and modern backend development (Python/Django).</p>
+                <div class="mentor-tags">
+                    <span>#Technology</span>
+                    <span>#Python</span>
+                    <span>#AWS</span>
+                </div>
+                <a href="mentor-profile.html" class="profile-btn button">View Profile</a>
+            </div>
+            
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mentorship Connect. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

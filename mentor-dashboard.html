@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentor Dashboard - MentorMatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+    <header>
+        <nav>
+            <div class="logo"><a href="index.html">MentorMatch</a></div>
+            <ul>
+                <li><a href="#">Manage Profile</a></li>
+                <li><a href="mentor-dashboard.html">My Dashboard</a></li> 
+                <li><a href="#">Logout</a></li> 
+            </ul>
+        </nav>
+    </header>
+
+    <main class="dashboard-container">
+        <h1>Welcome, Mentor Aisha! 🌟</h1>
+        <p>Manage your sessions, track mentees' progress, and update your availability.</p>
+
+        <section class="summary-cards">
+            <div class="summary-card status-sessions">
+                <h4>Upcoming Sessions</h4>
+                <div class="big-number">4</div>
+                <p>Scheduled this week</p>
+            </div>
+            <div class="summary-card status-goals">
+                <h4>Active Mentees</h4>
+                <div class="big-number">8</div>
+                <p>Currently coaching</p>
+            </div>
+            <div class="summary-card status-mentor">
+                <h4>Earnings (Mo.)</h4>
+                <div class="big-number">₹8k</div>
+                <p>Pending payout</p>
+            </div>
+        </section>
+
+        <section class="dashboard-content-layout">
+            <div class="upcoming-sessions-panel">
+                <h2>🗓️ Availability & Calendar</h2>
+                <p>Set your available time slots for the next 7 days.</p>
+                <div class="calendar-management">
+                    <input type="date" value="2025-12-10">
+                    <input type="time" value="10:00"> to <input type="time" value="12:00">
+                    <button class="submit-btn join-btn">Add Slot</button>
+                    <p class="availability-status">Status: **Available**</p>
+                </div>
+                <h3 style="margin-top: 30px;">Pending Sessions</h3>
+                <div class="session-item">
+                    <p class="session-title">**Mentee: John Doe**</p>
+                    <p class="session-details">Topic: Resume Review | Thursday, Dec 11, 4:00 PM IST</p>
+                    <button class="join-btn">View Goal</button>
+                </div>
+            </div>
+
+            <div class="progress-tracking-panel">
+                <h2>👥 My Active Mentees</h2>
+                
+                <div class="mentee-item">
+                    <span class="mentee-name">Priya K.</span>
+                    <span class="mentee-progress">2/5 Goals Achieved</span>
+                    <button class="join-btn">Review</button>
+                </div>
+                <div class="mentee-item">
+                    <span class="mentee-name">Ben L.</span>
+                    <span class="mentee-progress">1/3 Goals Achieved</span>
+                    <button class="join-btn">Review</button>
+                </div>
+                <div class="mentee-item">
+                    <span class="mentee-name">Sarah M.</span>
+                    <span class="mentee-progress">New Mentee</span>
+                    <button class="join-btn">Review</button>
+                </div>
+                
+                <a href="#" class="view-all-link">View All Mentees &raquo;</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mentorship Connect. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
